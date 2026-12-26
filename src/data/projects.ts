@@ -1,4 +1,4 @@
-// Curated projects shown as featured cards (combined from developer-profile.md and the CV; edit freely)
+// Curated projects shown as featured cards (keep in step with the resume and CV; edit freely)
 import type { ImageMetadata } from "astro";
 import type { CuratedProject } from "../lib/types";
 import dtsDocumentIntake from "../assets/screenshots/DTS/Document Intake.png";
@@ -19,8 +19,8 @@ export const curatedProjects: CuratedProject[] = [
     {
         slug: "dts-prototype",
         title: "Document Tracking System (DTS)",
-        summary: "Thesis project for DepEd Iligan: a document tracking system with a tamper-evident audit trail built on SHA-256 hash-chaining and Ed25519 signatures for non-repudiation. It tracks physical documents by QR code, routes them by role across 14 departments, generates assignment, evaluation and transfer PDFs automatically, and provides admin analytics. Ported from Laravel 12 to vanilla PHP 8.3 and MySQL 8 for performance, with PDO transactions, pessimistic row locking and a containerized background worker.",
-        stack: ["PHP 8.3", "MySQL 8", "Laravel", "SHA-256", "Ed25519", "Docker"],
+        summary: "Thesis prototype for DepEd Iligan, where I am lead developer on a team of three. It tracks physical documents by QR code across 15 departments and signs every step into a SHA-256 hash chain with Ed25519 keys, so an edit made directly in the database is detected and the document is frozen. Administrators get turnaround statistics, PDF and Excel reports, backups and a daily integrity check. First built in Laravel 12, then rewritten in plain PHP 8.3 and MySQL 8, with database transactions, row locking and a background worker.",
+        stack: ["PHP 8.3", "MySQL 8", "JavaScript", "Tailwind CSS", "SHA-256", "Ed25519", "Nginx", "PHPUnit"],
         screenshots: [
             dtsDocumentIntake,
             dtsGuestSubmission,
@@ -42,9 +42,9 @@ export const curatedProjects: CuratedProject[] = [
     },
     {
         slug: "recruitment-selection-process",
-        title: "Recruitment & Selection Process Dashboard",
-        summary: "Administrative dashboard that replaced DepEd Iligan's paper-based personnel recruitment workflow, built with a partner during my internship. Administrators manage applicants, job positions and recruitment phases in one portal, secured with role-based authentication and session middleware.",
-        stack: ["Node.js", "Express", "JavaScript", "Handlebars"],
+        title: "Recruitment Selection Process",
+        summary: "Web system that digitizes DepEd Iligan's paper-based recruitment and selection process, built with a partner during my internship. Staff manage applicants, vacancies and evaluations through each step, generate notices and send them by email, and export reports to Excel. Applicants use a separate portal to apply, submit requirements and check their status. Staff sign-in uses JWT.",
+        stack: ["Node.js", "Express", "MySQL", "JWT", "Handlebars", "Bootstrap"],
         screenshots: [
             rspDashboard,
             rspDeliberation,
@@ -81,8 +81,8 @@ export const curatedProjects: CuratedProject[] = [
     {
         slug: "pounce",
         title: "Pounce",
-        summary: "Hyper-local micro-task marketplace that connects students with short paid gigs. A full-stack MERN application with user authentication, gig posting and browsing, and real-time messaging between clients and freelancers over WebSockets.",
-        stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "WebSocket"],
+        summary: "Campus marketplace for student gigs, built as a proof of concept. Students post small jobs and other students claim them, which opens an end-to-end encrypted chat, so the database stores only encrypted messages. Gig updates and online status appear live over WebSockets, with Redis alongside MongoDB.",
+        stack: ["React", "Node.js", "Express", "MongoDB", "Redis", "Socket.IO", "Tailwind CSS"],
         screenshots: [
             pounceDashboard,
             pounceLogIn,

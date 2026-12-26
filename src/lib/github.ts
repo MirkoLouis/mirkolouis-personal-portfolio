@@ -11,6 +11,8 @@ export const EXCLUDED_REPOS: string[] = [
     "skills-introduction-to-github",
     "introduction-to-github",
     "MirkoLouis",
+    // Not ready to show yet; remove this line when it is
+    "OpenFlow",
 ];
 
 // Local dev cache lifetime: 24 hours

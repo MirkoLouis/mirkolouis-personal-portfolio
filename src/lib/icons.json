@@ -2,6 +2,7 @@
     "html": "e736",
     "css": "e749",
     "javascript": "e781",
+    "typescript": "e8ca",
     "bootstrap": "e747",
     "handlebars": "e7f7",
     "astro": "e735",
@@ -33,6 +34,5 @@
     "tailwind": "e8ba",
     "mongodb": "e7a4",
     "redis": "e76d",
-    "sqlite": "e7c4",
     "nginx": "e776"
 }

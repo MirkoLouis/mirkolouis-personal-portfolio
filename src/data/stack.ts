@@ -13,6 +13,7 @@ export const stackGroups: StackGroup[] = [
             { label: "HTML", icon: "html" },
             { label: "CSS", icon: "css" },
             { label: "JavaScript", icon: "javascript" },
+            { label: "TypeScript", icon: "typescript" },
             { label: "React", icon: "react" },
             { label: "Tailwind CSS", icon: "tailwind" },
             { label: "Bootstrap", icon: "bootstrap" },
@@ -37,7 +38,6 @@ export const stackGroups: StackGroup[] = [
             { label: "MySQL", icon: "mysql" },
             { label: "MongoDB", icon: "mongodb" },
             { label: "Redis", icon: "redis" },
-            { label: "SQLite", icon: "sqlite" },
         ],
     },
     {
