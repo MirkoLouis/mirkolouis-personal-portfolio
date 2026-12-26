@@ -12,7 +12,6 @@
     "express": "e7d3",
     "python": "e73c",
     "flask": "e7dc",
-    "fastapi": "e7d5",
     "mysql": "e704",
     "linux": "f17c",
     "nixos": "f313",
@@ -35,6 +34,5 @@
     "tailwind": "e8ba",
     "mongodb": "e7a4",
     "redis": "e76d",
-    "postgresql": "e76e",
     "nginx": "e776"
 }

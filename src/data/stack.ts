@@ -30,7 +30,6 @@ export const stackGroups: StackGroup[] = [
             { label: "Express", icon: "express" },
             { label: "Python", icon: "python" },
             { label: "Flask", icon: "flask" },
-            { label: "FastAPI", icon: "fastapi" },
         ],
     },
     {
@@ -39,7 +38,6 @@ export const stackGroups: StackGroup[] = [
             { label: "MySQL", icon: "mysql" },
             { label: "MongoDB", icon: "mongodb" },
             { label: "Redis", icon: "redis" },
-            { label: "PostgreSQL", icon: "postgresql" },
         ],
     },
     {

@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 -   **Projects**: Corrected the Document Tracking System, Recruitment Selection Process and Pounce descriptions and stacks to match their code.
--   **Stack**: Added TypeScript, FastAPI and PostgreSQL; removed SQLite.
+-   **Stack**: Added TypeScript; removed SQLite.
 -   **More on GitHub**: OpenFlow is hidden until it is ready.
 
 ## [3.0.0] - 2026-11-01
