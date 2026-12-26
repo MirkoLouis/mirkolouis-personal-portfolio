@@ -2,6 +2,7 @@
     "html": "e736",
     "css": "e749",
     "javascript": "e781",
+    "typescript": "e8ca",
     "bootstrap": "e747",
     "handlebars": "e7f7",
     "astro": "e735",
@@ -11,6 +12,7 @@
     "express": "e7d3",
     "python": "e73c",
     "flask": "e7dc",
+    "fastapi": "e7d5",
     "mysql": "e704",
     "linux": "f17c",
     "nixos": "f313",
@@ -33,6 +35,6 @@
     "tailwind": "e8ba",
     "mongodb": "e7a4",
     "redis": "e76d",
-    "sqlite": "e7c4",
+    "postgresql": "e76e",
     "nginx": "e776"
 }
